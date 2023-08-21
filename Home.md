@@ -1,4 +1,4 @@
-Welcome to the webstore (a.k.a. Digital Storefront) wiki!
+# Welcome to the Webstore (a.k.a. Digital Storefront) Wiki!
 
-
-[Troubleshooting]
+## Table of Contents
+[Troubleshooting](https://github.com/scientist-softserv/webstore/wiki/Troubleshooting)
