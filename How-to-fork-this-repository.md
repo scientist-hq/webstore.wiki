@@ -1,0 +1,21 @@
+### This article is only pertinent for repository's that will be created and maintained by the Software Services team at Scientist.com.
+<hr>
+
+_As of August 9, 2023, we are choosing to base client repo’s on a fork of this repo, instead of turning this repo into a template. If you are interested in the discussion about that decision, it can be found [here](https://assaydepot.slack.com/archives/C03FZDALABG/p1691519451857729)._
+
+Follow the steps below to fork the webstore to the [scientist-softserv organization](https://github.com/scientist-softserv), instead of your personal account.
+
+- Visit https://github.com/scientist-softserv/webstore
+- Press the “+” button in the top right corner and select “new repository” from the drop down menu
+- Update the required “owner” and “repository name” fields
+  - owner: scientist-softserv
+  - repository name: `<client>-digital-storefront`
+- Change the visibility to public and press “create repository”
+- Navigate to your local version of the [webstore](https://github.com/scientist-softserv/webstore/) (or clone it locally if you haven’t already)
+- Once there:
+  - `git remote add <client> https://github.com/scientist-softserv/phenovista-digital-storefront.git`
+  - `git push <client>`
+- Refresh the page at `github.com/scientist-softserv/<client>-digital-storefront`
+- Success! :tada:
+
+Now you can clone the newly forked repo you created and begin working!
