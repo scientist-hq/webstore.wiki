@@ -14,7 +14,7 @@ Follow the steps below to fork the webstore to the [scientist-softserv organizat
 - Change the visibility to public and press “create repository”
 - Navigate to your local version of the [webstore](https://github.com/scientist-softserv/webstore/) (or clone it locally if you haven’t already)
 - Once there:
-  - `git remote add <client> https://github.com/scientist-softserv/phenovista-digital-storefront.git`
+  - `git remote add <client> https://github.com/scientist-softserv/<client>-digital-storefront.git`
   - `git push <client>`
 - Refresh the page at `github.com/scientist-softserv/<client>-digital-storefront`
 - Success! :tada:
