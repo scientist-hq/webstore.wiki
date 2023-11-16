@@ -18,4 +18,4 @@ TypeError [ERR_INVALID_URL]: Invalid URL
 ```
 </details>
 
-Solution: correct the value of `NEXTAUTH_URL` in `.env.local`. If this is the initial setup and you don't know that value yet, comment the variable out.
+Solution: correct the value of `NEXTAUTH_URL` in `.env.development`. If this is the initial setup and you don't know that value yet, comment the variable out.
