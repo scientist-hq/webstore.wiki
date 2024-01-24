@@ -1,0 +1,2 @@
+# Google Tag Manager
+[GTM](https://marketingplatform.google.com/about/tag-manager/) is an optional feature for this application. In order for it to be used in the production environment, the `googleTagManagerId` value in "ops/production-deploy.tmpl.yaml" will be to be updated.
