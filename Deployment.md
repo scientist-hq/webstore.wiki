@@ -2,7 +2,7 @@
 In order to deploy with GA, updated the variables in the [staging](https://github.com/scientist-softserv/webstore/blob/main/ops/staging-deploy.tmpl.yaml) and [production](https://github.com/scientist-softserv/webstore/blob/main/ops/production-deploy.tmpl.yaml) ops files, accordingly.
 
 # Vercel
-This option is only for the "webstore" repository. The individual instances will use the Github Actions deployment process. 
+This option is only for the "webstore" repository. The individual instances will use the [GitHub Actions](https://github.com/scientist-softserv/webstore/wiki/Deployment#github-actions) deployment process. 
 
 _As of August 18, 2023 only Alisha Evans and Chris Petersen are authorized users on the Scientist-Softserv Vercel team. Teams do not exist on their own. You must have a personal account, and then be added as a member to the team. Each team member is $20/mo. A personal, hobby, account is free._
 
