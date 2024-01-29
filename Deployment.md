@@ -1,7 +1,12 @@
-# Deploying to the Scientist-Softserv Vercel team
-_As of August 18, 2023 only Alisha Evans and Chris Petersen are authorized users on the Scientist-Softserv Vercel team. Teams do not exist on their own. You must have a personal account, and then be added as a member to the team. Each team member is about 0/mo. A personal, hobby, account is free._
+# Github Actions
+In order to deploy with GA, updated the variables in the [staging](https://github.com/scientist-softserv/webstore/blob/main/ops/staging-deploy.tmpl.yaml) and [production](https://github.com/scientist-softserv/webstore/blob/main/ops/production-deploy.tmpl.yaml) ops files, accordingly.
 
-We are allowing vercel access to specific repo’s only, so each new one must be added, even though they’re all in the scientist-softserv github org.
+# Vercel
+This option is only for the "webstore" repository. The individual instances will use the Github Actions deployment process. 
+
+_As of August 18, 2023 only Alisha Evans and Chris Petersen are authorized users on the Scientist-Softserv Vercel team. Teams do not exist on their own. You must have a personal account, and then be added as a member to the team. Each team member is $20/mo. A personal, hobby, account is free._
+
+If another repository in the scientist-softserv github organization needs to be deployed through Vercel, use the steps below.
 
 - An authorized user must log into their vercel account and switch to the Scientist-Softserv team
 - From the dashboard press the “Add New” button. In the drop down click “project”
