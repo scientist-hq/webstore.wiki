@@ -1,5 +1,8 @@
 # Github Actions
-In order to deploy with GA, updated the variables in the [staging](https://github.com/scientist-softserv/webstore/blob/main/ops/staging-deploy.tmpl.yaml) and [production](https://github.com/scientist-softserv/webstore/blob/main/ops/production-deploy.tmpl.yaml) ops files, accordingly.
+In order to deploy with GA, update the following:
+- variables in the [staging](https://github.com/scientist-softserv/webstore/blob/main/ops/staging-deploy.tmpl.yaml) and [production](https://github.com/scientist-softserv/webstore/blob/main/ops/production-deploy.tmpl.yaml) ops files
+- `image.repository` in "charts/webstore/values.yaml"
+  - Do not rename "charts/webstore" in the individual DS instances. this will allow for easier syncing between the repository's
 
 # Vercel
 This option is only for the "webstore" repository. The individual instances will use the [GitHub Actions](https://github.com/scientist-softserv/webstore/wiki/Deployment#github-actions) deployment process. 
