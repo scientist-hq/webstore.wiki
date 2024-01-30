@@ -30,3 +30,11 @@ If changes are made to this repository that you'd like to bring into the fork, u
   - `git config pull.rebase false`
 - Pull in the main branch: `git pull upstream main`
 - Fix any merge conflicts and push to the remote
+
+## Common updates
+- `name` in "package.json"
+- [Environment variables](https://github.com/scientist-softserv/webstore/wiki/Environment-Variables)
+- "cypress.config.js"
+- "docker-compose.yaml"
+- All sentry config files
+- [Deployment configuration](https://github.com/scientist-softserv/webstore/wiki/Deployment)
