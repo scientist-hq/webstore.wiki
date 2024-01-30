@@ -31,7 +31,8 @@ If changes are made to this repository that you'd like to bring into the fork, u
 - Pull in the main branch: `git pull upstream main`
 - Fix any merge conflicts and push to the remote
 
-## Common updates
+## Common updates after forking
+There may be additional changes needed depending on the requirements of the new repository, but begin at the places below:
 - `name` in "package.json"
 - [Environment variables](https://github.com/scientist-softserv/webstore/wiki/Environment-Variables)
 - "cypress.config.js"
