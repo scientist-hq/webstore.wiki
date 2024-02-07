@@ -4,6 +4,13 @@ In order to deploy with GA, update the following:
 - `image.repository` in "charts/webstore/values.yaml"
   - Do not rename "charts/webstore" in the individual DS instances. this will allow for easier syncing between the repository's
 
+## When using a CNAME
+If the production deployed instance points at domain A, and domain B has been configured with a CNAME that points at domain A, there are some values that need to be changed in the [production](https://github.com/scientist-softserv/webstore/blob/main/ops/production-deploy.tmpl.yaml) ops file.
+
+For example, lets say a site is deployed to webstore.softserv.cloud, but the CNAME of store.webstore.com is set up point at webstore.softserv.cloud. The `appBaseUrl` and `nextAuthUrl` variables in the production ops file need to point at store.webstore.com.
+
+This is so that the redirect flow after signing in works properly. Ref: https://github.com/scientist-softserv/phenovista-digital-storefront/issues/46
+
 # Vercel
 This option is only for the "webstore" repository. The individual instances will use the [GitHub Actions](https://github.com/scientist-softserv/webstore/wiki/Deployment#github-actions) deployment process. 
 
