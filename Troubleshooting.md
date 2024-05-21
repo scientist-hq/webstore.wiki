@@ -1,4 +1,4 @@
-##### TypeError [ERR_INVALID_URL]: Invalid URL
+### TypeError [ERR_INVALID_URL]: Invalid URL
 <details>
 <summary>INFO</summary>
 
@@ -22,7 +22,7 @@ TypeError [ERR_INVALID_URL]: Invalid URL
 Correct the value of `NEXTAUTH_URL` in `.env.development`. (Reference `.env.development.example` for details) If this is the initial setup and you don't know that value yet, comment the variable out.
 </details>
 
-##### Outgoing request timed out after XXXms
+### Outgoing request timed out after XXXms
 <details>
 <summary>INFO</summary>
 
@@ -51,7 +51,7 @@ https://next-auth.js.org/errors#oauth_callback_error outgoing request timed out 
 
 **SOLUTION**
 
-add the below to the providers object in "[...nextauth].js". e.g., after the "token" property.
+Add the below to the providers object in "[...nextauth].js". e.g., after the "token" property. This is mainly necessary when running the local webstore against a local instance of rx.
 ``` js
 httpOptions: {
   timeout: 100000,
@@ -59,7 +59,7 @@ httpOptions: {
 ```
 </details>
 
-##### Unable to get local issuer certificate
+### Unable to get local issuer certificate
 <details>
 <summary>INFO</summary>
 
